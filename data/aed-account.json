@@ -1,0 +1,745 @@
+{
+  "account": {
+    "cif": "59775682",
+    "number": "1015977568201",
+    "name": "Aetherlink Technologies FZE",
+    "type": "CURRENT ACCOUNT",
+    "currency": "AED",
+    "effectiveAvailable": 134.76,
+    "preferredCurrency": "AED",
+    "preferredAvailable": 134.76,
+    "status": "Active",
+    "country": "UNITED ARAB EMIRATES",
+    "nomineeDetails": "--",
+    "bicCode": "EBILAEADXXX",
+    "iban": "AE410260001015977568201",
+    "registeredAddress": "11,BUSINESSC,SPC FREE ZONESHARJAH PUBLISHING CITY FREE ZONE",
+    "unclearedBalance": 0,
+    "taxRegistrationNumber": "--",
+    "mailingAddress": "--"
+  },
+  "openingBalance": 29.56,
+  "transactions": [
+    {
+      "id": "reference-1",
+      "date": "2026-12-13",
+      "valueDate": "2026-12-13",
+      "narration": "VALUE ADDE…",
+      "reference": "25-399342420-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 72
+    },
+    {
+      "id": "reference-2",
+      "date": "2026-12-13",
+      "valueDate": "2026-12-13",
+      "narration": "CHARGESDT…",
+      "reference": "25-399342420-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 71
+    },
+    {
+      "id": "reference-3",
+      "date": "2026-12-13",
+      "valueDate": "2026-12-13",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-399342420-1-151",
+      "debit": 50,
+      "credit": 0,
+      "createdAt": 70
+    },
+    {
+      "id": "reference-4",
+      "date": "2026-12-13",
+      "valueDate": "2026-12-13",
+      "narration": "IPP Customer …",
+      "reference": "1625-208138448-1-421",
+      "debit": 0,
+      "credit": 280,
+      "createdAt": 69
+    },
+    {
+      "id": "reference-5",
+      "date": "2026-12-02",
+      "valueDate": "2026-11-30",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 0.46,
+      "credit": 0,
+      "createdAt": 68
+    },
+    {
+      "id": "reference-6",
+      "date": "2026-12-02",
+      "valueDate": "2026-11-30",
+      "narration": "TRANSFERPa…",
+      "reference": "--",
+      "debit": 9.3,
+      "credit": 0,
+      "createdAt": 67
+    },
+    {
+      "id": "reference-7",
+      "date": "2026-12-02",
+      "valueDate": "2026-11-30",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 7.5,
+      "credit": 0,
+      "createdAt": 66
+    },
+    {
+      "id": "reference-8",
+      "date": "2026-12-02",
+      "valueDate": "2026-11-30",
+      "narration": "TRANSFERNO…",
+      "reference": "--",
+      "debit": 150,
+      "credit": 0,
+      "createdAt": 65
+    },
+    {
+      "id": "reference-9",
+      "date": "2026-11-23",
+      "valueDate": "2026-11-23",
+      "narration": "TRANSFER-D…",
+      "reference": "25-393983830-1-151",
+      "debit": 0,
+      "credit": 18.27,
+      "createdAt": 64
+    },
+    {
+      "id": "reference-10",
+      "date": "2026-11-20",
+      "valueDate": "2026-11-20",
+      "narration": "VALUE ADDE…",
+      "reference": "25-393631151-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 63
+    },
+    {
+      "id": "reference-11",
+      "date": "2026-11-20",
+      "valueDate": "2026-11-20",
+      "narration": "CHARGESDT…",
+      "reference": "25-393631151-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 62
+    },
+    {
+      "id": "reference-12",
+      "date": "2026-11-20",
+      "valueDate": "2026-11-20",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-393631151-1-151",
+      "debit": 42300,
+      "credit": 0,
+      "createdAt": 61
+    },
+    {
+      "id": "reference-13",
+      "date": "2026-11-20",
+      "valueDate": "2026-11-20",
+      "narration": "TRANSFER-D…",
+      "reference": "25-393630217-1-151",
+      "debit": 0,
+      "credit": 42374.8,
+      "createdAt": 60
+    },
+    {
+      "id": "reference-14",
+      "date": "2026-11-20",
+      "valueDate": "2026-11-20",
+      "narration": "TRANSFER-D…",
+      "reference": "25-393569777-1-151",
+      "debit": 30,
+      "credit": 0,
+      "createdAt": 59
+    },
+    {
+      "id": "reference-15",
+      "date": "2026-11-16",
+      "valueDate": "2026-11-16",
+      "narration": "TRANSFER-D…",
+      "reference": "25-392829309-1-151",
+      "debit": 50,
+      "credit": 0,
+      "createdAt": 58
+    },
+    {
+      "id": "reference-16",
+      "date": "2026-11-12",
+      "valueDate": "2026-11-12",
+      "narration": "TRANSFER-D…",
+      "reference": "25-392237753-1-151",
+      "debit": 0,
+      "credit": 7.31,
+      "createdAt": 57
+    },
+    {
+      "id": "reference-17",
+      "date": "2026-11-11",
+      "valueDate": "2026-11-11",
+      "narration": "TRANSFER-D…",
+      "reference": "25-392096266-1-151",
+      "debit": 0,
+      "credit": 19.74,
+      "createdAt": 56
+    },
+    {
+      "id": "reference-18",
+      "date": "2026-11-10",
+      "valueDate": "2026-11-10",
+      "narration": "VALUE ADDE…",
+      "reference": "25-391871118-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 55
+    },
+    {
+      "id": "reference-19",
+      "date": "2026-11-10",
+      "valueDate": "2026-11-10",
+      "narration": "CHARGESDT…",
+      "reference": "25-391871118-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 54
+    },
+    {
+      "id": "reference-20",
+      "date": "2026-11-10",
+      "valueDate": "2026-11-10",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-391871118-1-151",
+      "debit": 37200,
+      "credit": 0,
+      "createdAt": 53
+    },
+    {
+      "id": "reference-21",
+      "date": "2026-11-10",
+      "valueDate": "2026-11-10",
+      "narration": "TRANSFER-D…",
+      "reference": "25-391870387-1-151",
+      "debit": 0,
+      "credit": 37278.87,
+      "createdAt": 52
+    },
+    {
+      "id": "reference-22",
+      "date": "2026-11-09",
+      "valueDate": "2026-11-09",
+      "narration": "VALUE ADDE…",
+      "reference": "25-391761196-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 51
+    },
+    {
+      "id": "reference-23",
+      "date": "2026-11-09",
+      "valueDate": "2026-11-09",
+      "narration": "CHARGESDT…",
+      "reference": "25-391761196-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 50
+    },
+    {
+      "id": "reference-24",
+      "date": "2026-11-09",
+      "valueDate": "2026-11-09",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-391761196-1-151",
+      "debit": 56600,
+      "credit": 0,
+      "createdAt": 49
+    },
+    {
+      "id": "reference-25",
+      "date": "2026-11-09",
+      "valueDate": "2026-11-09",
+      "narration": "TRANSFER-D…",
+      "reference": "25-391760858-1-151",
+      "debit": 0,
+      "credit": 56584.97,
+      "createdAt": 48
+    },
+    {
+      "id": "reference-26",
+      "date": "2026-11-09",
+      "valueDate": "2026-11-09",
+      "narration": "TRANSFER-D…",
+      "reference": "25-391650638-1-151",
+      "debit": 50,
+      "credit": 0,
+      "createdAt": 47
+    },
+    {
+      "id": "reference-27",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "VALUE ADDE…",
+      "reference": "25-390748519-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 46
+    },
+    {
+      "id": "reference-28",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "CHARGESDT…",
+      "reference": "25-390748519-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 45
+    },
+    {
+      "id": "reference-29",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-390748519-1-151",
+      "debit": 35600,
+      "credit": 0,
+      "createdAt": 44
+    },
+    {
+      "id": "reference-30",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "TRANSFER-D…",
+      "reference": "25-390747264-1-151",
+      "debit": 0,
+      "credit": 35635.02,
+      "createdAt": 43
+    },
+    {
+      "id": "reference-31",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 7.5,
+      "credit": 0,
+      "createdAt": 42
+    },
+    {
+      "id": "reference-32",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "TRANSFERFin…",
+      "reference": "--",
+      "debit": 150,
+      "credit": 0,
+      "createdAt": 41
+    },
+    {
+      "id": "reference-33",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 1.71,
+      "credit": 0,
+      "createdAt": 40
+    },
+    {
+      "id": "reference-34",
+      "date": "2026-11-04",
+      "valueDate": "2026-11-04",
+      "narration": "TRANSFERFin…",
+      "reference": "--",
+      "debit": 34.3,
+      "credit": 0,
+      "createdAt": 39
+    },
+    {
+      "id": "reference-35",
+      "date": "2026-11-03",
+      "valueDate": "2026-11-03",
+      "narration": "VALUE ADDE…",
+      "reference": "25-390454648-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 38
+    },
+    {
+      "id": "reference-36",
+      "date": "2026-11-03",
+      "valueDate": "2026-11-03",
+      "narration": "CHARGESDT…",
+      "reference": "25-390454648-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 37
+    },
+    {
+      "id": "reference-37",
+      "date": "2026-11-03",
+      "valueDate": "2026-11-03",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-390454648-1-151",
+      "debit": 36600,
+      "credit": 0,
+      "createdAt": 36
+    },
+    {
+      "id": "reference-38",
+      "date": "2026-11-03",
+      "valueDate": "2026-11-03",
+      "narration": "TRANSFER-D…",
+      "reference": "25-390452504-1-151",
+      "debit": 0,
+      "credit": 36877.04,
+      "createdAt": 35
+    },
+    {
+      "id": "reference-39",
+      "date": "2026-11-03",
+      "valueDate": "2026-11-03",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 1.74,
+      "credit": 0,
+      "createdAt": 34
+    },
+    {
+      "id": "reference-40",
+      "date": "2026-11-03",
+      "valueDate": "2026-11-03",
+      "narration": "TRANSFERPa…",
+      "reference": "--",
+      "debit": 34.79,
+      "credit": 0,
+      "createdAt": 33
+    },
+    {
+      "id": "reference-41",
+      "date": "2026-11-02",
+      "valueDate": "2026-11-02",
+      "narration": "TRANSFER-D…",
+      "reference": "25-390380147-1-151",
+      "debit": 0,
+      "credit": 36.53,
+      "createdAt": 32
+    },
+    {
+      "id": "reference-42",
+      "date": "2026-11-02",
+      "valueDate": "2026-10-31",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 1.5,
+      "credit": 0,
+      "createdAt": 31
+    },
+    {
+      "id": "reference-43",
+      "date": "2026-11-02",
+      "valueDate": "2026-10-31",
+      "narration": "TRANSFERPa…",
+      "reference": "--",
+      "debit": 29.91,
+      "credit": 0,
+      "createdAt": 30
+    },
+    {
+      "id": "reference-44",
+      "date": "2026-10-29",
+      "valueDate": "2026-10-29",
+      "narration": "VALUE ADDE…",
+      "reference": "25-388894846-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 29
+    },
+    {
+      "id": "reference-45",
+      "date": "2026-10-29",
+      "valueDate": "2026-10-29",
+      "narration": "CHARGESDT…",
+      "reference": "25-388894846-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 28
+    },
+    {
+      "id": "reference-46",
+      "date": "2026-10-29",
+      "valueDate": "2026-10-29",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-388894846-1-151",
+      "debit": 36500,
+      "credit": 0,
+      "createdAt": 27
+    },
+    {
+      "id": "reference-47",
+      "date": "2026-10-29",
+      "valueDate": "2026-10-29",
+      "narration": "TRANSFER-D…",
+      "reference": "25-388893298-1-151",
+      "debit": 0,
+      "credit": 36511.74,
+      "createdAt": 26
+    },
+    {
+      "id": "reference-48",
+      "date": "2026-10-29",
+      "valueDate": "2026-10-29",
+      "narration": "TRANSFER-D…",
+      "reference": "25-388873067-1-151",
+      "debit": 20,
+      "credit": 0,
+      "createdAt": 25
+    },
+    {
+      "id": "reference-49",
+      "date": "2026-10-27",
+      "valueDate": "2026-10-27",
+      "narration": "VALUE ADDE…",
+      "reference": "25-388165671-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 24
+    },
+    {
+      "id": "reference-50",
+      "date": "2026-10-27",
+      "valueDate": "2026-10-27",
+      "narration": "CHARGESDT…",
+      "reference": "25-388165671-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 23
+    },
+    {
+      "id": "reference-51",
+      "date": "2026-10-27",
+      "valueDate": "2026-10-27",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-388165671-1-151",
+      "debit": 36550,
+      "credit": 0,
+      "createdAt": 22
+    },
+    {
+      "id": "reference-52",
+      "date": "2026-10-27",
+      "valueDate": "2026-10-27",
+      "narration": "TRANSFER-D…",
+      "reference": "25-388163689-1-151",
+      "debit": 0,
+      "credit": 36566.53,
+      "createdAt": 21
+    },
+    {
+      "id": "reference-53",
+      "date": "2026-10-26",
+      "valueDate": "2026-10-26",
+      "narration": "TRANSFER-D…",
+      "reference": "25-387894165-1-151",
+      "debit": 30,
+      "credit": 0,
+      "createdAt": 20
+    },
+    {
+      "id": "reference-54",
+      "date": "2026-10-23",
+      "valueDate": "2026-10-23",
+      "narration": "VALUE ADDE…",
+      "reference": "25-387278637-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 19
+    },
+    {
+      "id": "reference-55",
+      "date": "2026-10-23",
+      "valueDate": "2026-10-23",
+      "narration": "CHARGESDT…",
+      "reference": "25-387278637-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 18
+    },
+    {
+      "id": "reference-56",
+      "date": "2026-10-23",
+      "valueDate": "2026-10-23",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-387278637-1-151",
+      "debit": 102310,
+      "credit": 0,
+      "createdAt": 17
+    },
+    {
+      "id": "reference-57",
+      "date": "2026-10-23",
+      "valueDate": "2026-10-23",
+      "narration": "TRANSFER-D…",
+      "reference": "25-387277911-1-151",
+      "debit": 0,
+      "credit": 102320.53,
+      "createdAt": 16
+    },
+    {
+      "id": "reference-58",
+      "date": "2026-10-22",
+      "valueDate": "2026-10-22",
+      "narration": "VALUE ADDE…",
+      "reference": "25-386955318-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 15
+    },
+    {
+      "id": "reference-59",
+      "date": "2026-10-22",
+      "valueDate": "2026-10-22",
+      "narration": "CHARGESDT…",
+      "reference": "25-386955318-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 14
+    },
+    {
+      "id": "reference-60",
+      "date": "2026-10-22",
+      "valueDate": "2026-10-22",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-386955318-1-151",
+      "debit": 92250,
+      "credit": 0,
+      "createdAt": 13
+    },
+    {
+      "id": "reference-61",
+      "date": "2026-10-22",
+      "valueDate": "2026-10-22",
+      "narration": "TRANSFER-D…",
+      "reference": "25-386954323-1-151",
+      "debit": 0,
+      "credit": 92274.78,
+      "createdAt": 12
+    },
+    {
+      "id": "reference-62",
+      "date": "2026-10-22",
+      "valueDate": "2026-10-22",
+      "narration": "TRANSFER-D…",
+      "reference": "25-386934377-1-151",
+      "debit": 20,
+      "credit": 0,
+      "createdAt": 11
+    },
+    {
+      "id": "reference-63",
+      "date": "2026-10-14",
+      "valueDate": "2026-10-14",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 7.5,
+      "credit": 0,
+      "createdAt": 10
+    },
+    {
+      "id": "reference-64",
+      "date": "2026-10-14",
+      "valueDate": "2026-10-14",
+      "narration": "TRANSFERFin…",
+      "reference": "--",
+      "debit": 150,
+      "credit": 0,
+      "createdAt": 9
+    },
+    {
+      "id": "reference-65",
+      "date": "2026-10-14",
+      "valueDate": "2026-10-14",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 3.54,
+      "credit": 0,
+      "createdAt": 8
+    },
+    {
+      "id": "reference-66",
+      "date": "2026-10-14",
+      "valueDate": "2026-10-14",
+      "narration": "TRANSFERFin…",
+      "reference": "--",
+      "debit": 70.85,
+      "credit": 0,
+      "createdAt": 7
+    },
+    {
+      "id": "reference-67",
+      "date": "2026-10-13",
+      "valueDate": "2026-10-13",
+      "narration": "VALUE ADDE…",
+      "reference": "25-385452191-1-151",
+      "debit": 0.05,
+      "credit": 0,
+      "createdAt": 6
+    },
+    {
+      "id": "reference-68",
+      "date": "2026-10-13",
+      "valueDate": "2026-10-13",
+      "narration": "CHARGESDT…",
+      "reference": "25-385452191-1-151",
+      "debit": 1,
+      "credit": 0,
+      "createdAt": 5
+    },
+    {
+      "id": "reference-69",
+      "date": "2026-10-13",
+      "valueDate": "2026-10-13",
+      "narration": "DFT-DTB TT R…",
+      "reference": "25-385452191-1-151",
+      "debit": 348550,
+      "credit": 0,
+      "createdAt": 4
+    },
+    {
+      "id": "reference-70",
+      "date": "2026-10-13",
+      "valueDate": "2026-10-13",
+      "narration": "TRANSFER-D…",
+      "reference": "25-385394025-1-151",
+      "debit": 0,
+      "credit": 348824.97,
+      "createdAt": 3
+    },
+    {
+      "id": "reference-71",
+      "date": "2026-10-02",
+      "valueDate": "2026-09-30",
+      "narration": "TRANSFERVal…",
+      "reference": "--",
+      "debit": 1.41,
+      "credit": 0,
+      "createdAt": 2
+    },
+    {
+      "id": "reference-72",
+      "date": "2026-10-02",
+      "valueDate": "2026-09-30",
+      "narration": "TRANSFERPa…",
+      "reference": "--",
+      "debit": 28.15,
+      "credit": 0,
+      "createdAt": 1
+    }
+  ],
+  "payments": []
+}
